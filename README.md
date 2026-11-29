@@ -4,8 +4,8 @@
 
 ## La idea
 
-Sistema de punto de venta (POS, *point of sale*): registrar productos, ventas y medios de pago, y emitir
-comprobantes.
+Sistema de punto de venta (POS, *point of sale*). El alcance y el stack están por documentar cuando se
+recupere el código.
 
 ## Para retomarlo
 
